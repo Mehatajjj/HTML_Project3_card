@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #664ba2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;  
+    height: 100vh;
+}
+
+.container{
+    max-width: 400px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 10px 0px 60px rgba(0,0,0,0.2);
+    padding: 20px;
+}
+
+.header {
+    margin-bottom: 20px;
+}
+
+.header h2{
+    color: #664BA2;
+    font-size: medium;
+}
+
+.header p{
+    font-size: 0.5rem;
+}
+
+form{
+    font-size: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+
+.form-block label{
+    display: block;
+}
+
+.form-block input,
+.form-block select,
+.form-block textarea{
+    border: 1px solid rgb(157, 151, 151);
+    border-radius: 5px;
+    font-size: 10px;
+    width: 100%;
+    padding: 5px 10px;
+}
+
+.form-block textarea{
+    resize: none;
+}
+
+.form-block input:focus{
+    border: 2px solid aqua;
+}
+
+form button{
+    background-color: blueviolet;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: white;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+form button:hover{
+   background-color: linear-gradient(135deg, #667EEA 0%, #664BA2 100%);
+
+}
+
+input:invalid:not(:placeholder-shown),textarea:invalid:not(:placeholder-shown){
+    border: 2px solid red;
+}
+
+input:valid:not(:placeholder-shown),textarea:valid:not(:placeholder-shown){
+    border: 2px solid rgb(29,236,43);
+}
